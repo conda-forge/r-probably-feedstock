@@ -3,7 +3,7 @@
 
 package:
   name: r-probably
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a3cc87495614a9b08b73e9c6c61487c785ecd5ed1c79ec008d3b297895af8cf5
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
